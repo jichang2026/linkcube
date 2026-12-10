@@ -29,8 +29,9 @@ linkcube机场最新官网登录入口（附Shadowrocket / Quantumult X 使用�
 * 个人使用用途
 * 支持支付宝、微信、USDT
 
-👉 [立即订购](https://www.linkcube.org/cart.php?a=add&pid=1)
-
+👉 [立即订购](https://linkcube.org/aff.php?aff=6712)
+请务必用真实邮箱注册，否则收不到码，也看不到你买的套餐。填写错了可以有机会纠正。
+小火箭 Shadowrocket / Quantumult X: 旧导入方式已不适用，请改用【托管】模式导入配置。
 ---
 
 ### 标准套餐
