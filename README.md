@@ -60,6 +60,8 @@ LinkCube 提供多地区线路及专线传输，当前套餐页面显示包括�
 * 国际专线传输
 * 50+ 节点线路
 
+![Linkcube机场](https://raw.githubusercontent.com/jichang2026/linkcube/refs/heads/main/linkc.jpg)
+
 不同套餐实际可用节点及线路可能存在差异，请以官方订阅页面显示为准。
 
 ---
